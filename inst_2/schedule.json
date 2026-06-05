@@ -1,0 +1,340 @@
+{
+    "matches": [
+        {
+            "away_team": "DC",
+            "day": 1,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 2,
+            "home_team": "SRH",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "PBKS",
+            "day": 3,
+            "home_team": "MI",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "RR",
+            "day": 4,
+            "home_team": "DC",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "CSK",
+            "day": 5,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 6,
+            "home_team": "SRH",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "RCB",
+            "day": 7,
+            "home_team": "MI",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 8,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 9,
+            "home_team": "DC",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "SRH",
+            "day": 10,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 11,
+            "home_team": "MI",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "DC",
+            "day": 12,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 13,
+            "home_team": "PBKS",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "DC",
+            "day": 14,
+            "home_team": "SRH",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 15,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 16,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "DC",
+            "day": 17,
+            "home_team": "PBKS",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "SRH",
+            "day": 18,
+            "home_team": "RR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 19,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 20,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 21,
+            "home_team": "RR",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "SRH",
+            "day": 22,
+            "home_team": "DC",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 23,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 24,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "DC",
+            "day": 25,
+            "home_team": "RR",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "MI",
+            "day": 26,
+            "home_team": "SRH",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 27,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 28,
+            "home_team": "RR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 29,
+            "home_team": "PBKS",
+            "is_alt_venue": true
+        },
+        {
+            "away_team": "KKR",
+            "day": 30,
+            "home_team": "SRH",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 31,
+            "home_team": "DC",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 32,
+            "home_team": "PBKS",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 33,
+            "home_team": "RR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 34,
+            "home_team": "DC",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 35,
+            "home_team": "SRH",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 36,
+            "home_team": "RR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 37,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 38,
+            "home_team": "DC",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 39,
+            "home_team": "SRH",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "MI",
+            "day": 40,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "DC",
+            "day": 41,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "KKR",
+            "day": 42,
+            "home_team": "PBKS",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "SRH",
+            "day": 43,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 44,
+            "home_team": "MI",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 45,
+            "home_team": "DC",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 46,
+            "home_team": "PBKS",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "SRH",
+            "day": 47,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 48,
+            "home_team": "RR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "DC",
+            "day": 49,
+            "home_team": "MI",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "SRH",
+            "day": 50,
+            "home_team": "PBKS",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RCB",
+            "day": 51,
+            "home_team": "KKR",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 52,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "SRH",
+            "day": 53,
+            "home_team": "MI",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "PBKS",
+            "day": 54,
+            "home_team": "CSK",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "RR",
+            "day": 55,
+            "home_team": "RCB",
+            "is_alt_venue": false
+        },
+        {
+            "away_team": "CSK",
+            "day": 56,
+            "home_team": "MI",
+            "is_alt_venue": false
+        }
+    ]
+}

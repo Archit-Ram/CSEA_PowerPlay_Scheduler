@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Compiled binary
+solver
+phase1
+phase2
+
+# Archives
+*.zip
